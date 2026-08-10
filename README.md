@@ -41,6 +41,6 @@ Tests run with `TZ=Asia/Kolkata` so a solution that leans on the machine's defau
 ## Validation
 
 ```bash
-harbor run -p . --agent oracle
-harbor run -p . --agent claude-code --model claude-opus-4-8 --n-attempts 5
+harbor run -p . -a oracle -e docker
+harbor run -p . -a nop -e docker
 ```
